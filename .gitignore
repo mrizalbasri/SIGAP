@@ -1,0 +1,30 @@
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/.env
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Node.js / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/tsconfig.tsbuildinfo
+
+# Flutter / Mobile
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/pubspec.lock
+
+# General
+.DS_Store
+Thumbs.db
+*.log
